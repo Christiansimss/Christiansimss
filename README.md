@@ -10,7 +10,7 @@ IT Support → IAM &nbsp;|&nbsp; CompTIA Security+ &nbsp;|&nbsp; Hands-on labs i
 
 ## 👋 About Me
 
-I spent my IT support career in enterprise healthcare (**Kaiser Permanente** and **Sutter Health**), resolving the account lockouts, password resets and access requests that IAM teams exist to eliminate. Now I build the identity controls behind them: automated provisioning, Conditional Access, privileged access and hybrid identity across Microsoft Entra ID, Okta and Active Directory.
+I started my IT career as a workstation technician in enterprise healthcare (**Kaiser Permanente** and **Sutter Health**), supporting end users and devices in large Windows environments. Now I'm moving into Identity & Access Management, building hands-on labs in automated provisioning, Conditional Access, privileged access and hybrid identity across Microsoft Entra ID, Okta and Active Directory.
 
 ---
 
